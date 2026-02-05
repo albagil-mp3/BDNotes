@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">DBNotes</string>
+
+    <!-- Strings de la aplicación -->
+    <string name="no_notes_available">No hay notas disponibles</string>
+    <string name="note_created_on">Creada: %1$s</string>
+    <string name="edit_button">Editar</string>
+    <string name="delete_button">Eliminar</string>
+    <string name="title_required">El título es obligatorio</string>
+    <string name="note_added_success">Nota añadida correctamente</string>
+    <string name="note_add_error">Error al añadir la nota</string>
+    <string name="note_updated_success">Nota actualizada correctamente</string>
+    <string name="note_update_error">Error al actualizar la nota</string>
+    <string name="note_deleted_success">Nota eliminada correctamente</string>
+    <string name="all_notes_deleted">Todas las notas han sido eliminadas</string>
+    <string name="search_prompt">Introduce un término de búsqueda</string>
+    <string name="search_results">Encontradas %1$d notas</string>
+    <string name="total_notes">Total de notas: %1$d</string>
+    <string name="confirm_delete_title">Confirmar eliminación</string>
+    <string name="confirm_delete_note">¿Estás seguro de que quieres eliminar esta nota?</string>
+    <string name="confirm_delete_all">¿Estás seguro de que quieres eliminar TODAS las notas?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="edit_note_title">Editar Nota</string>
+    <string name="show_selected_note">Mostrar Nota Seleccionada</string>
+    <string name="no_note_selected">No hay ninguna nota seleccionada</string>
+    <string name="note_selected">Nota seleccionada: %1$s</string>
+    <string name="menu_view_list">Ver en lista</string>
+    <string name="menu_delete_all">Eliminar todas</string>
+</resources>
